@@ -1,9 +1,9 @@
 # dropbox-sign
 Dropbox Sign v3 API
 
-## Upgrading to 2.1.0
+## Upgrading to 2.0.0
 
-Version 2.1.0 is generated with OpenAPI Generator 7.26.0. Existing code keeps working, with these changes:
+Version 2.0.0 is generated with OpenAPI Generator 7.26.0. Existing code keeps working, with these changes:
 
 - **Python 3.10 or later is required.** Python 3.8 and 3.9 are no longer supported; pip keeps installing 1.x on those versions.
 - **Dependencies:** `urllib3 >= 2.8.0` and `pydantic >= 2.11`.
