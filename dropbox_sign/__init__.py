@@ -15,7 +15,7 @@ Do not edit the class manually.
 """  # noqa: E501
 
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 
 # import apis into sdk package
 from dropbox_sign.apis import *
@@ -214,6 +214,9 @@ from dropbox_sign.models.signature_request_send_request import (
 from dropbox_sign.models.signature_request_send_with_template_request import (
     SignatureRequestSendWithTemplateRequest,
 )
+from dropbox_sign.models.signature_request_signer_experience import (
+    SignatureRequestSignerExperience,
+)
 from dropbox_sign.models.signature_request_update_request import (
     SignatureRequestUpdateRequest,
 )
@@ -272,6 +275,7 @@ from dropbox_sign.models.sub_form_fields_per_document_type_enum import (
 from dropbox_sign.models.sub_merge_field import SubMergeField
 from dropbox_sign.models.sub_o_auth import SubOAuth
 from dropbox_sign.models.sub_options import SubOptions
+from dropbox_sign.models.sub_sender_options import SubSenderOptions
 from dropbox_sign.models.sub_signature_request_grouped_signers import (
     SubSignatureRequestGroupedSigners,
 )
@@ -279,6 +283,7 @@ from dropbox_sign.models.sub_signature_request_signer import SubSignatureRequest
 from dropbox_sign.models.sub_signature_request_template_signer import (
     SubSignatureRequestTemplateSigner,
 )
+from dropbox_sign.models.sub_signer_experience import SubSignerExperience
 from dropbox_sign.models.sub_signing_options import SubSigningOptions
 from dropbox_sign.models.sub_team_response import SubTeamResponse
 from dropbox_sign.models.sub_template_role import SubTemplateRole
@@ -397,6 +402,9 @@ from dropbox_sign.models.template_response_document_static_field_text import (
 )
 from dropbox_sign.models.template_response_field_avg_text_length import (
     TemplateResponseFieldAvgTextLength,
+)
+from dropbox_sign.models.template_response_sender_options import (
+    TemplateResponseSenderOptions,
 )
 from dropbox_sign.models.template_response_signer_role import TemplateResponseSignerRole
 from dropbox_sign.models.template_update_files_request import TemplateUpdateFilesRequest
