@@ -5,7 +5,7 @@ additionalProperties:
   generatorLanguageVersion: ">=3.10"
   packageName: dropbox_sign
   projectName: dropbox-sign
-  packageVersion: 2.1.0
+  packageVersion: 2.2.0
   sortModelPropertiesByRequiredFlag: true
   legacyDiscriminatorBehavior: true
   packageAuthor: Dropbox Sign API Team
